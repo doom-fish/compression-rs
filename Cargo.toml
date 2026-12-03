@@ -9,7 +9,7 @@ description = "Safe Rust bindings for Apple's Compression and AppleArchive APIs 
 authors = ["Per Johansson <per@doom.fish>"]
 keywords = ["compression", "applearchive", "macos", "lzfse", "brotli"]
 categories = ["compression", "api-bindings", "os::macos-apis"]
-rust-version = "1.82"
+rust-version = "1.83"
 readme = "README.md"
 build = "build.rs"
 include = [
@@ -42,7 +42,7 @@ default = []
 raw-ffi = []
 
 [dependencies]
-doom-fish-utils = { version = ">=0.4.1, <0.5", path = "../doom-fish-utils" }
+doom-fish-utils = { version = "0.5.0", path = "../doom-fish-utils" }
 
 [package.metadata.docs.rs]
 all-features = true
